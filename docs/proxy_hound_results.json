@@ -1,64 +1,64 @@
 {
   "metadata": {
-    "generated_at": "2026-12-16T03:49:15.151179+00:00",
+    "generated_at": "2026-12-16T19:00:18.811673+00:00",
     "total_working": 10000,
     "hunt_stats": {
-      "total_proxies": 807078,
-      "working_proxies": 17525,
-      "success_rate": 2.17,
+      "total_proxies": 807333,
+      "working_proxies": 17593,
+      "success_rate": 2.18,
       "by_type": {
-        "https": 15617,
-        "socks4": 976,
-        "socks5": 932
+        "https": 15607,
+        "socks4": 988,
+        "socks5": 998
       },
       "by_repository": {
         "heads/main": {
-          "count": 14737,
+          "count": 14773,
           "avg_hunt_score": 50.0,
-          "avg_response_time": 1421.4
+          "avg_response_time": 1427.0
         },
         "Proxy-List/main": {
-          "count": 1598,
+          "count": 1617,
           "avg_hunt_score": 50.0,
-          "avg_response_time": 1160.3
+          "avg_response_time": 1168.8
         },
         "PROXY-List/master": {
-          "count": 703,
+          "count": 709,
           "avg_hunt_score": 50.0,
-          "avg_response_time": 1062.4
+          "avg_response_time": 1042.5
         },
         "main/proxies": {
-          "count": 487,
+          "count": 494,
           "avg_hunt_score": 50.0,
-          "avg_response_time": 833.3
+          "avg_response_time": 838.7
         }
       },
       "by_country": {
-        "United States": 2760,
-        "China": 2716,
-        "Canada": 2420,
-        "Singapore": 1140,
-        "Netherlands": 1024,
-        "Vietnam": 626,
-        "The Netherlands": 474,
-        "Japan": 436,
-        "Indonesia": 381,
-        "Germany": 368
+        "United States": 2765,
+        "China": 2743,
+        "Canada": 2422,
+        "Singapore": 1145,
+        "Netherlands": 1028,
+        "Vietnam": 625,
+        "The Netherlands": 471,
+        "Japan": 445,
+        "Germany": 368,
+        "Indonesia": 366
       },
       "by_city": {
         "Montreal, Canada": 2375,
-        "Singapore, Singapore": 1140,
-        "Beijing, China": 935,
+        "Singapore, Singapore": 1145,
+        "Beijing, China": 938,
         "Phoenix, United States": 778,
-        "Ashburn, United States": 507,
+        "Ashburn, United States": 508,
         "Naaldwijk, Netherlands": 457,
         "Amsterdam, Netherlands": 424,
-        "Hangzhou, China": 380,
-        "Tokyo, Japan": 361,
-        "Shenzhen, China": 358
+        "Hangzhou, China": 384,
+        "Tokyo, Japan": 369,
+        "Shenzhen, China": 366
       },
       "hunt_success": {},
-      "geolocated_proxies": 16256,
+      "geolocated_proxies": 16324,
       "countries_found": 10,
       "cities_found": 10
     },
@@ -68,6 +68,17 @@
   },
   "proxies": [
     {
+      "ip": "54.198.140.56",
+      "port": 56725,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 6.22,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "139.177.229.17",
       "port": 8080,
       "type": "socks4",
@@ -76,6 +87,17 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 6.6,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "3.231.160.150",
+      "port": 11143,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 6.79,
       "hunt_score": 50.0
     },
     {
@@ -343,6 +365,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "98.94.14.234",
+      "port": 8181,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 10.61,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "139.177.229.19",
       "port": 8080,
       "type": "https",
@@ -362,6 +395,17 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 10.98,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "34.229.190.39",
+      "port": 4091,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 11.01,
       "hunt_score": 50.0
     },
     {
@@ -406,6 +450,17 @@
       "country": "United States",
       "city": "Manassas",
       "response_time_ms": 14.08,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "44.200.234.67",
+      "port": 8097,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 14.57,
       "hunt_score": 50.0
     },
     {
@@ -607,6 +662,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "47.85.161.37",
+      "port": 3128,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "United States",
+      "city": "Charlottesville",
+      "response_time_ms": 24.19,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "34.229.190.39",
       "port": 8092,
       "type": "https",
@@ -640,6 +706,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "198.199.86.11",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "North Bergen",
+      "response_time_ms": 24.91,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.18.84.215",
       "port": 80,
       "type": "socks5",
@@ -659,6 +736,17 @@
       "country": "United States",
       "city": "Clifton",
       "response_time_ms": 25.7,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "20.98.234.24",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Boydton",
+      "response_time_ms": 26.07,
       "hunt_score": 50.0
     },
     {
@@ -783,6 +871,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "18.217.248.118",
+      "port": 47170,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "United States",
+      "city": "Columbus",
+      "response_time_ms": 29.85,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "13.218.86.1",
       "port": 23806,
       "type": "socks5",
@@ -816,6 +915,28 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "18.217.248.118",
+      "port": 8158,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Columbus",
+      "response_time_ms": 31.57,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "18.224.94.46",
+      "port": 10366,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Columbus",
+      "response_time_ms": 33.11,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "5.161.161.53",
       "port": 80,
       "type": "https",
@@ -835,6 +956,28 @@
       "country": "United States",
       "city": "Atlanta",
       "response_time_ms": 33.71,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "198.199.86.11",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "North Bergen",
+      "response_time_ms": 33.93,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "209.97.150.167",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Clifton",
+      "response_time_ms": 34.39,
       "hunt_score": 50.0
     },
     {
@@ -893,6 +1036,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "18.222.231.188",
+      "port": 27161,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Columbus",
+      "response_time_ms": 37.51,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "18.217.248.118",
       "port": 13838,
       "type": "https",
@@ -945,6 +1099,17 @@
       "country": "United States",
       "city": "Halfmoon",
       "response_time_ms": 38.59,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "35.183.29.62",
+      "port": 4851,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Canada",
+      "city": "Montreal",
+      "response_time_ms": 39.18,
       "hunt_score": 50.0
     },
     {
@@ -1014,6 +1179,28 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "52.15.61.155",
+      "port": 1080,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "United States",
+      "city": "Columbus",
+      "response_time_ms": 44.4,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "209.97.150.167",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Clifton",
+      "response_time_ms": 44.54,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "34.120.166.23",
       "port": 8080,
       "type": "socks5",
@@ -1033,6 +1220,17 @@
       "country": "Canada",
       "city": "Toronto",
       "response_time_ms": 45.39,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "209.97.150.167",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Clifton",
+      "response_time_ms": 45.45,
       "hunt_score": 50.0
     },
     {
@@ -1443,17 +1641,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "18.222.231.188",
-      "port": 27161,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Columbus",
-      "response_time_ms": 54.78,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "147.93.40.143",
       "port": 3128,
       "type": "https",
@@ -1817,17 +2004,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "44.200.234.67",
-      "port": 8097,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Ashburn",
-      "response_time_ms": 63.44,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "104.129.194.46",
       "port": 10030,
       "type": "https",
@@ -1902,17 +2078,6 @@
       "country": "United States",
       "city": "San Jose",
       "response_time_ms": 64.6,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "138.2.217.100",
-      "port": 8888,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Washington",
-      "response_time_ms": 64.64,
       "hunt_score": 50.0
     },
     {
@@ -2136,17 +2301,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "34.229.190.39",
-      "port": 4091,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Ashburn",
-      "response_time_ms": 69.92,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "104.129.194.43",
       "port": 11028,
       "type": "https",
@@ -2155,17 +2309,6 @@
       "country": "United States",
       "city": "Reston",
       "response_time_ms": 69.93,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "209.97.150.167",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Clifton",
-      "response_time_ms": 69.97,
       "hunt_score": 50.0
     },
     {
@@ -2188,17 +2331,6 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 71.56,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "18.224.94.46",
-      "port": 10366,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Columbus",
-      "response_time_ms": 71.62,
       "hunt_score": 50.0
     },
     {
@@ -2312,17 +2444,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "198.199.86.11",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "North Bergen",
-      "response_time_ms": 75.59,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "18.224.94.46",
       "port": 16287,
       "type": "https",
@@ -2335,13 +2456,13 @@
     },
     {
       "ip": "159.203.61.169",
-      "port": 3128,
+      "port": 80,
       "type": "https",
       "source": "repository:heads/main",
       "repository": "heads/main",
       "country": "Canada",
       "city": "Toronto",
-      "response_time_ms": 77.55,
+      "response_time_ms": 77.01,
       "hunt_score": 50.0
     },
     {
@@ -2455,28 +2576,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "98.94.14.234",
-      "port": 8181,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Ashburn",
-      "response_time_ms": 82.4,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "35.183.29.62",
-      "port": 4851,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Canada",
-      "city": "Montreal",
-      "response_time_ms": 83.01,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "38.247.144.16",
       "port": 8080,
       "type": "https",
@@ -2510,17 +2609,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "198.199.86.11",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "North Bergen",
-      "response_time_ms": 83.72,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "157.230.84.55",
       "port": 3000,
       "type": "socks5",
@@ -2551,6 +2639,17 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 85.11,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "23.95.91.167",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Marietta",
+      "response_time_ms": 85.42,
       "hunt_score": 50.0
     },
     {
@@ -2675,17 +2774,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "20.98.234.24",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Boydton",
-      "response_time_ms": 88.73,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "104.129.194.45",
       "port": 11567,
       "type": "https",
@@ -2727,6 +2815,17 @@
       "country": "United States",
       "city": "Dublin",
       "response_time_ms": 90.49,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "31.56.65.108",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Morehead City",
+      "response_time_ms": 90.51,
       "hunt_score": 50.0
     },
     {
@@ -3819,17 +3918,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "98.81.204.137",
-      "port": 9459,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Ashburn",
-      "response_time_ms": 116.68,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "136.49.39.94",
       "port": 8888,
       "type": "https",
@@ -4025,17 +4113,6 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 120.65,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "70.38.101.182",
-      "port": 40000,
-      "type": "https",
-      "source": "repository:main/proxies",
-      "repository": "main/proxies",
-      "country": "Canada",
-      "city": "Montreal",
-      "response_time_ms": 120.79,
       "hunt_score": 50.0
     },
     {
@@ -4457,17 +4534,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "23.95.91.167",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Marietta",
-      "response_time_ms": 129.28,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.228.251",
       "port": 15005,
       "type": "https",
@@ -4509,6 +4575,17 @@
       "country": "United States",
       "city": "North Charleston",
       "response_time_ms": 130.22,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "137.66.1.45",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Gunnison",
+      "response_time_ms": 130.63,
       "hunt_score": 50.0
     },
     {
@@ -5150,6 +5227,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "34.127.40.229",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "The Dalles",
+      "response_time_ms": 142.59,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "147.78.180.112",
       "port": 8085,
       "type": "https",
@@ -5224,17 +5312,6 @@
       "country": "United States",
       "city": "San Jose",
       "response_time_ms": 145.27,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "138.68.60.8",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "San Jose",
-      "response_time_ms": 145.35,
       "hunt_score": 50.0
     },
     {
@@ -5590,17 +5667,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "34.43.46.91",
-      "port": 80,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "United States",
-      "city": "Mountain View",
-      "response_time_ms": 153.3,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "45.32.180.79",
       "port": 80,
       "type": "socks5",
@@ -5741,6 +5807,28 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 157.32,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "56.112.93.245",
+      "port": 17468,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Canada",
+      "city": "Calgary",
+      "response_time_ms": 158.28,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "8.208.98.106",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United Kingdom",
+      "city": "London",
+      "response_time_ms": 158.51,
       "hunt_score": 50.0
     },
     {
@@ -6360,6 +6448,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "18.170.45.5",
+      "port": 21005,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United Kingdom",
+      "city": "London",
+      "response_time_ms": 173.68,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "43.153.80.169",
       "port": 80,
       "type": "https",
@@ -6635,6 +6734,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "2.27.154.28",
+      "port": 4145,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 179.0,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "35.243.0.213",
       "port": 10048,
       "type": "https",
@@ -6767,6 +6877,39 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "2.27.154.28",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 181.77,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "63.180.203.233",
+      "port": 52857,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Germany",
+      "city": "Frankfurt",
+      "response_time_ms": 181.82,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "34.83.88.197",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "The Dalles",
+      "response_time_ms": 181.88,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.165.150",
       "port": 35539,
       "type": "https",
@@ -6811,6 +6954,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "2.27.154.28",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 182.55,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "35.243.0.214",
       "port": 10007,
       "type": "https",
@@ -6822,6 +6976,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "2.27.154.28",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 183.08,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "35.243.0.214",
       "port": 10035,
       "type": "https",
@@ -6830,6 +6995,17 @@
       "country": "United States",
       "city": "Los Angeles",
       "response_time_ms": 183.21,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "2.27.154.28",
+      "port": 1080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 183.27,
       "hunt_score": 50.0
     },
     {
@@ -6951,6 +7127,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 185.52,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "94.26.106.100",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 185.53,
       "hunt_score": 50.0
     },
     {
@@ -7196,6 +7383,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "138.68.60.8",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "San Jose",
+      "response_time_ms": 192.27,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "16.62.229.137",
       "port": 3128,
       "type": "socks4",
@@ -7226,6 +7424,17 @@
       "country": "Canada",
       "city": "Toronto",
       "response_time_ms": 192.47,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "15.217.214.40",
+      "port": 2648,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Spain",
+      "city": "Zaragoza",
+      "response_time_ms": 192.76,
       "hunt_score": 50.0
     },
     {
@@ -7446,6 +7655,17 @@
       "country": "United States",
       "city": "Portland",
       "response_time_ms": 196.28,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "38.225.45.18",
+      "port": 999,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Mexico",
+      "city": "Yurecuaro",
+      "response_time_ms": 196.34,
       "hunt_score": 50.0
     },
     {
@@ -7779,17 +7999,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "3.21.247.154",
-      "port": 4761,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Columbus",
-      "response_time_ms": 203.11,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "15.223.188.196",
       "port": 8064,
       "type": "https",
@@ -7864,17 +8073,6 @@
       "country": "United States",
       "city": "Phoenix",
       "response_time_ms": 204.53,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "43.153.123.79",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Santa Clara",
-      "response_time_ms": 204.65,
       "hunt_score": 50.0
     },
     {
@@ -8274,6 +8472,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "18.175.170.244",
+      "port": 53508,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United Kingdom",
+      "city": "London",
+      "response_time_ms": 212.38,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "35.243.1.4",
       "port": 10071,
       "type": "https",
@@ -8326,17 +8535,6 @@
       "country": "Mexico",
       "city": "Quer\u00e9taro",
       "response_time_ms": 213.97,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "8.208.98.106",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United Kingdom",
-      "city": "London",
-      "response_time_ms": 214.0,
       "hunt_score": 50.0
     },
     {
@@ -8659,6 +8857,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "93.123.16.101",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "response_time_ms": 221.14,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "131.153.163.125",
       "port": 22863,
       "type": "https",
@@ -8703,6 +8912,28 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "93.123.16.23",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "response_time_ms": 222.57,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "93.123.16.38",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "response_time_ms": 222.75,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "201.130.108.251",
       "port": 3128,
       "type": "https",
@@ -8714,17 +8945,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "2.27.154.28",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 223.02,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.236.18",
       "port": 2561,
       "type": "https",
@@ -8733,6 +8953,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 223.45,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "93.123.16.69",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "response_time_ms": 223.54,
       "hunt_score": 50.0
     },
     {
@@ -8901,6 +9132,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "129.153.97.250",
+      "port": 9443,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Phoenix",
+      "response_time_ms": 226.45,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "13.56.16.181",
       "port": 7192,
       "type": "https",
@@ -9052,6 +9294,17 @@
       "country": "United States",
       "city": "Los Angeles",
       "response_time_ms": 228.99,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "93.123.16.14",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Bulgaria",
+      "city": "Sofia",
+      "response_time_ms": 229.05,
       "hunt_score": 50.0
     },
     {
@@ -9286,17 +9539,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "2.27.154.28",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 233.35,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "201.174.239.25",
       "port": 8080,
       "type": "https",
@@ -9330,28 +9572,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "2.27.154.28",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 233.76,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "2.27.154.28",
-      "port": 4145,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 233.99,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "198.24.188.139",
       "port": 31002,
       "type": "socks5",
@@ -9371,6 +9591,17 @@
       "country": "Mexico",
       "city": "Santiago de Quer\u00e9taro",
       "response_time_ms": 234.38,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "34.105.252.3",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United Kingdom",
+      "city": "London",
+      "response_time_ms": 234.64,
       "hunt_score": 50.0
     },
     {
@@ -9473,6 +9704,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "134.209.29.120",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United Kingdom",
+      "city": "London",
+      "response_time_ms": 236.34,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "104.129.194.43",
       "port": 11042,
       "type": "https",
@@ -9503,17 +9745,6 @@
       "country": null,
       "city": null,
       "response_time_ms": 236.72,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "116.203.139.209",
-      "port": 8081,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Nuremberg",
-      "response_time_ms": 236.8,
       "hunt_score": 50.0
     },
     {
@@ -9605,17 +9836,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "64.188.29.191",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Los Angeles",
-      "response_time_ms": 238.44,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "40.176.219.253",
       "port": 20000,
       "type": "https",
@@ -9668,17 +9888,6 @@
       "country": "United States",
       "city": "Phoenix",
       "response_time_ms": 238.99,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "2.27.154.28",
-      "port": 1080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 239.09,
       "hunt_score": 50.0
     },
     {
@@ -10265,17 +10474,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.88.234.239",
-      "port": 40011,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Mexico",
-      "city": "Mexico City",
-      "response_time_ms": 247.03,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.166.35",
       "port": 53281,
       "type": "https",
@@ -10738,6 +10936,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "43.153.123.79",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "San Jose",
+      "response_time_ms": 255.38,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.165.206",
       "port": 20097,
       "type": "https",
@@ -11043,6 +11252,17 @@
       "country": "United States",
       "city": "Santa Clara",
       "response_time_ms": 261.49,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "34.43.46.91",
+      "port": 80,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "United States",
+      "city": "Mountain View",
+      "response_time_ms": 261.64,
       "hunt_score": 50.0
     },
     {
@@ -11387,17 +11607,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "170.244.91.65",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Venezuela",
-      "city": "San Francisco de Yare",
-      "response_time_ms": 268.36,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "108.35.32.222",
       "port": 3128,
       "type": "https",
@@ -11629,14 +11838,14 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "161.22.33.72",
+      "ip": "138.121.15.230",
       "port": 999,
       "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Venezuela",
-      "city": "Caracas",
-      "response_time_ms": 273.66,
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Colombia",
+      "city": "Bogot\u00e1",
+      "response_time_ms": 273.37,
       "hunt_score": 50.0
     },
     {
@@ -12267,6 +12476,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "158.180.35.21",
+      "port": 8888,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 282.22,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.168.78",
       "port": 55439,
       "type": "https",
@@ -12311,6 +12531,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "78.186.146.140",
+      "port": 3310,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Turkey",
+      "city": "Istanbul",
+      "response_time_ms": 283.3,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.164.178",
       "port": 13635,
       "type": "https",
@@ -12319,17 +12550,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 283.32,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "65.108.159.129",
-      "port": 5153,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Finland",
-      "city": "Helsinki",
-      "response_time_ms": 283.33,
       "hunt_score": 50.0
     },
     {
@@ -12421,17 +12641,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "137.66.1.45",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Gunnison",
-      "response_time_ms": 284.48,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.165.78",
       "port": 64924,
       "type": "https",
@@ -12517,6 +12726,17 @@
       "country": "Russia",
       "city": "Moscow",
       "response_time_ms": 285.57,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "64.188.29.191",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Los Angeles",
+      "response_time_ms": 285.6,
       "hunt_score": 50.0
     },
     {
@@ -12729,17 +12949,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "93.123.16.101",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "response_time_ms": 288.88,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.91",
       "port": 14451,
       "type": "https",
@@ -12748,17 +12957,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 289.03,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "93.123.16.23",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "response_time_ms": 289.05,
       "hunt_score": 50.0
     },
     {
@@ -12880,17 +13078,6 @@
       "country": "Germany",
       "city": "Frankfurt am Main",
       "response_time_ms": 290.52,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "93.123.16.38",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "response_time_ms": 290.59,
       "hunt_score": 50.0
     },
     {
@@ -13169,17 +13356,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "93.123.16.69",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "response_time_ms": 296.2,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "35.182.12.78",
       "port": 43939,
       "type": "socks5",
@@ -13367,17 +13543,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "93.123.16.14",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "response_time_ms": 298.83,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "131.153.163.234",
       "port": 33752,
       "type": "https",
@@ -13386,17 +13551,6 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 298.92,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "93.123.16.66",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bulgaria",
-      "city": "Sofia",
-      "response_time_ms": 299.02,
       "hunt_score": 50.0
     },
     {
@@ -13763,17 +13917,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "78.186.146.140",
-      "port": 3310,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "T\u00fcrkiye",
-      "city": "Istanbul",
-      "response_time_ms": 307.55,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "13.208.246.143",
       "port": 46020,
       "type": "https",
@@ -13826,6 +13969,17 @@
       "country": "Australia",
       "city": "Sydney",
       "response_time_ms": 307.91,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "181.143.237.211",
+      "port": 8085,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Colombia",
+      "city": "Cali",
+      "response_time_ms": 308.0,
       "hunt_score": 50.0
     },
     {
@@ -14089,6 +14243,17 @@
       "repository": "heads/main",
       "country": "Germany",
       "city": "Nuremberg",
+      "response_time_ms": 313.42,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "161.35.70.249",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
       "response_time_ms": 313.42,
       "hunt_score": 50.0
     },
@@ -15699,6 +15864,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "194.182.187.78",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Austria",
+      "city": "Vienna",
+      "response_time_ms": 337.03,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.163.54",
       "port": 8250,
       "type": "https",
@@ -16612,6 +16788,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "185.135.69.34",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Iraq",
+      "city": "Al Mansour",
+      "response_time_ms": 350.78,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "78.12.230.52",
       "port": 7413,
       "type": "socks5",
@@ -16686,17 +16873,6 @@
       "country": "United States",
       "city": "Phoenix",
       "response_time_ms": 351.68,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "47.85.161.37",
-      "port": 3128,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "United States",
-      "city": "Charlottesville",
-      "response_time_ms": 351.85,
       "hunt_score": 50.0
     },
     {
@@ -16865,6 +17041,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "145.220.227.67",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Netherlands",
+      "city": "Gemeente Utrecht",
+      "response_time_ms": 354.41,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "131.153.163.28",
       "port": 9070,
       "type": "https",
@@ -17008,6 +17195,28 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "145.220.227.2",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Netherlands",
+      "city": "Gemeente Utrecht",
+      "response_time_ms": 356.14,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "145.220.227.24",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Netherlands",
+      "city": "Gemeente Utrecht",
+      "response_time_ms": 356.19,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "167.71.2.126",
       "port": 8888,
       "type": "https",
@@ -17049,6 +17258,17 @@
       "country": "United States",
       "city": "Tempe",
       "response_time_ms": 356.62,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "145.220.227.28",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Netherlands",
+      "city": "Gemeente Utrecht",
+      "response_time_ms": 356.63,
       "hunt_score": 50.0
     },
     {
@@ -17104,6 +17324,17 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 357.29,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "139.162.185.210",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 357.38,
       "hunt_score": 50.0
     },
     {
@@ -17316,17 +17547,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "176.111.37.5",
-      "port": 39811,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Hong Kong",
-      "city": "Tsim Sha Tsui",
-      "response_time_ms": 360.52,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.162.35",
       "port": 51299,
       "type": "https",
@@ -17368,17 +17588,6 @@
       "country": "United States",
       "city": "Reston",
       "response_time_ms": 361.22,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "16.163.88.228",
-      "port": 80,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Hong Kong",
-      "city": "Hong Kong",
-      "response_time_ms": 361.4,
       "hunt_score": 50.0
     },
     {
@@ -17511,17 +17720,6 @@
       "country": "United States",
       "city": "Los Angeles",
       "response_time_ms": 363.17,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "38.19.41.208",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Colombia",
-      "city": "Restrepo",
-      "response_time_ms": 363.23,
       "hunt_score": 50.0
     },
     {
@@ -17789,6 +17987,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "94.26.106.100",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 367.62,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "35.243.0.214",
       "port": 80,
       "type": "https",
@@ -17954,6 +18163,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "94.26.106.100",
+      "port": 4145,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 369.76,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "200.187.163.209",
       "port": 3128,
       "type": "https",
@@ -18028,6 +18248,17 @@
       "country": "Germany",
       "city": "Frankfurt am Main",
       "response_time_ms": 371.25,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "94.26.106.100",
+      "port": 1080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 371.53,
       "hunt_score": 50.0
     },
     {
@@ -18306,17 +18537,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "72.56.73.23",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 375.32,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "89.144.53.75",
       "port": 3128,
       "type": "https",
@@ -18405,6 +18625,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "45.166.73.129",
+      "port": 999,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Chile",
+      "city": "Valpara\u00edso",
+      "response_time_ms": 376.03,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "192.210.203.107",
       "port": 3128,
       "type": "https",
@@ -18424,17 +18655,6 @@
       "country": "United States",
       "city": "Los Angeles",
       "response_time_ms": 376.34,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "209.14.115.9",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Colombia",
-      "city": "Bogota",
-      "response_time_ms": 376.55,
       "hunt_score": 50.0
     },
     {
@@ -18666,6 +18886,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 378.48,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "79.59.124.55",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Italy",
+      "city": "Lendinara",
+      "response_time_ms": 378.57,
       "hunt_score": 50.0
     },
     {
@@ -19208,6 +19439,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "46.232.249.203",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Nuremberg",
+      "response_time_ms": 383.27,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "209.97.204.27",
       "port": 8080,
       "type": "https",
@@ -19260,17 +19502,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 383.77,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "85.137.90.190",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Amsterdam",
-      "response_time_ms": 383.94,
       "hunt_score": 50.0
     },
     {
@@ -19348,17 +19579,6 @@
       "country": "Germany",
       "city": "Nuremberg",
       "response_time_ms": 384.95,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "185.135.69.34",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Iraq",
-      "city": "Al Mansour",
-      "response_time_ms": 385.0,
       "hunt_score": 50.0
     },
     {
@@ -19571,6 +19791,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "95.211.198.233",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 388.71,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "119.28.176.85",
       "port": 8082,
       "type": "https",
@@ -19579,17 +19810,6 @@
       "country": "Hong Kong",
       "city": "Hong Kong",
       "response_time_ms": 388.78,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "181.143.237.211",
-      "port": 8085,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Colombia",
-      "city": "Cali",
-      "response_time_ms": 388.85,
       "hunt_score": 50.0
     },
     {
@@ -20099,6 +20319,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "72.56.73.23",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 396.05,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.164.178",
       "port": 4917,
       "type": "https",
@@ -20118,17 +20349,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 396.2,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "51.159.110.222",
-      "port": 8081,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "France",
-      "city": "Paris",
-      "response_time_ms": 396.49,
       "hunt_score": 50.0
     },
     {
@@ -20217,17 +20437,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 398.05,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "80.74.54.148",
-      "port": 3128,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "Germany",
-      "city": "Kevelaer",
-      "response_time_ms": 398.34,
       "hunt_score": 50.0
     },
     {
@@ -20338,17 +20547,6 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 399.52,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "145.220.227.2",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Utrecht",
-      "response_time_ms": 399.56,
       "hunt_score": 50.0
     },
     {
@@ -20613,6 +20811,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 402.24,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "91.92.155.207",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Switzerland",
+      "city": "Zurich",
+      "response_time_ms": 402.44,
       "hunt_score": 50.0
     },
     {
@@ -21122,6 +21331,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "16.163.88.228",
+      "port": 80,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "response_time_ms": 408.43,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "68.183.219.135",
       "port": 80,
       "type": "https",
@@ -21130,17 +21350,6 @@
       "country": "Germany",
       "city": "Frankfurt",
       "response_time_ms": 408.44,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "139.162.185.210",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 408.47,
       "hunt_score": 50.0
     },
     {
@@ -21163,17 +21372,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 408.81,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "161.35.70.249",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 408.82,
       "hunt_score": 50.0
     },
     {
@@ -21452,6 +21650,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "43.198.78.37",
+      "port": 3400,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "response_time_ms": 411.8,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "141.0.11.239",
       "port": 80,
       "type": "socks4",
@@ -21584,28 +21793,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "145.220.227.24",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Utrecht",
-      "response_time_ms": 413.77,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "217.52.247.87",
-      "port": 1976,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "Giza",
-      "response_time_ms": 413.89,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "144.124.251.24",
       "port": 10338,
       "type": "https",
@@ -21705,6 +21892,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "3.96.141.200",
+      "port": 25996,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Canada",
+      "city": "Montreal",
+      "response_time_ms": 414.63,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "67.43.228.254",
       "port": 10729,
       "type": "https",
@@ -21713,17 +21911,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 414.65,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "145.220.227.67",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Utrecht",
-      "response_time_ms": 414.67,
       "hunt_score": 50.0
     },
     {
@@ -21804,17 +21991,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "145.220.227.28",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "The Netherlands",
-      "city": "Utrecht",
-      "response_time_ms": 415.44,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "154.21.92.198",
       "port": 3038,
       "type": "https",
@@ -21823,6 +21999,17 @@
       "country": "United States",
       "city": "Los Angeles",
       "response_time_ms": 415.45,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "85.192.63.222",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 415.47,
       "hunt_score": 50.0
     },
     {
@@ -22332,17 +22519,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "38.199.250.2",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Mexico",
-      "city": "Pueblo Hidalgo",
-      "response_time_ms": 421.67,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "95.9.64.205",
       "port": 1455,
       "type": "https",
@@ -22585,17 +22761,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "217.52.247.87",
-      "port": 1981,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "Giza",
-      "response_time_ms": 424.19,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "150.241.115.224",
       "port": 3128,
       "type": "https",
@@ -22648,17 +22813,6 @@
       "country": "Sweden",
       "city": "Stockholm",
       "response_time_ms": 425.09,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "151.243.153.157",
-      "port": 8118,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "United States",
-      "city": "Seattle",
-      "response_time_ms": 425.26,
       "hunt_score": 50.0
     },
     {
@@ -22769,6 +22923,17 @@
       "country": "Poland",
       "city": "Warsaw",
       "response_time_ms": 426.4,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "41.196.16.233",
+      "port": 1976,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Egypt",
+      "city": "Cairo",
+      "response_time_ms": 427.26,
       "hunt_score": 50.0
     },
     {
@@ -23025,17 +23190,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "139.162.78.109",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Japan",
-      "city": "Tokyo",
-      "response_time_ms": 429.58,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "140.245.41.132",
       "port": 5555,
       "type": "socks4",
@@ -23077,17 +23231,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 430.05,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "104.238.176.200",
-      "port": 10808,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 430.09,
       "hunt_score": 50.0
     },
     {
@@ -23363,17 +23506,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 432.91,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "46.232.249.203",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Nuremberg",
-      "response_time_ms": 433.0,
       "hunt_score": 50.0
     },
     {
@@ -23795,17 +23927,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "213.131.85.28",
-      "port": 1981,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "An N\u016bb\u0101r\u012byah",
-      "response_time_ms": 436.97,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "51.255.83.24",
       "port": 1081,
       "type": "https",
@@ -23861,17 +23982,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "47.79.33.142",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Japan",
-      "city": "Tokyo",
-      "response_time_ms": 438.23,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.170",
       "port": 31913,
       "type": "https",
@@ -23880,6 +23990,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 438.27,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "85.137.90.190",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Amsterdam",
+      "response_time_ms": 438.41,
       "hunt_score": 50.0
     },
     {
@@ -24686,6 +24807,28 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "83.168.74.163",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Poland",
+      "city": "Wroclaw",
+      "response_time_ms": 446.95,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "87.226.22.225",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Latvia",
+      "city": "Riga",
+      "response_time_ms": 447.12,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "18.100.126.55",
       "port": 56759,
       "type": "socks5",
@@ -24705,17 +24848,6 @@
       "country": "Ireland",
       "city": "Dublin",
       "response_time_ms": 447.34,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "41.196.16.233",
-      "port": 1981,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "Cairo",
-      "response_time_ms": 447.36,
       "hunt_score": 50.0
     },
     {
@@ -25104,6 +25236,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "79.110.202.131",
+      "port": 8081,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Poland",
+      "city": "Wroclaw",
+      "response_time_ms": 452.28,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "145.220.178.12",
       "port": 8080,
       "type": "https",
@@ -25167,6 +25310,17 @@
       "country": "Morocco",
       "city": "Beni Mellal",
       "response_time_ms": 452.63,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "200.10.29.73",
+      "port": 999,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Colombia",
+      "city": "Villavicencio",
+      "response_time_ms": 452.8,
       "hunt_score": 50.0
     },
     {
@@ -25258,17 +25412,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "197.164.101.11",
-      "port": 1981,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "Cairo",
-      "response_time_ms": 454.29,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "105.158.152.157",
       "port": 30001,
       "type": "https",
@@ -25335,6 +25478,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "201.48.246.21",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Brazil",
+      "city": "Araguari",
+      "response_time_ms": 455.63,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "200.59.191.163",
       "port": 999,
       "type": "https",
@@ -25387,6 +25541,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 456.3,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "31.148.207.153",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Ukraine",
+      "city": "Khmelnytskyi",
+      "response_time_ms": 456.41,
       "hunt_score": 50.0
     },
     {
@@ -25775,17 +25940,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "87.226.22.225",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Latvia",
-      "city": "Riga",
-      "response_time_ms": 460.86,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "13.53.139.178",
       "port": 59732,
       "type": "https",
@@ -25805,17 +25959,6 @@
       "country": "France",
       "city": "Strasbourg",
       "response_time_ms": 461.06,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "94.26.106.100",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 461.12,
       "hunt_score": 50.0
     },
     {
@@ -26138,17 +26281,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "41.196.16.233",
-      "port": 1976,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "Cairo",
-      "response_time_ms": 463.85,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "57.128.210.197",
       "port": 3155,
       "type": "https",
@@ -26322,17 +26454,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 466.29,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "38.19.229.215",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Peru",
-      "city": "Lima",
-      "response_time_ms": 466.39,
       "hunt_score": 50.0
     },
     {
@@ -26534,6 +26655,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "13.245.161.189",
+      "port": 5712,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "South Africa",
+      "city": "Cape Town",
+      "response_time_ms": 467.94,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "13.113.94.254",
       "port": 8080,
       "type": "https",
@@ -26586,6 +26718,17 @@
       "country": "Spain",
       "city": "Zaragoza",
       "response_time_ms": 468.59,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "77.42.95.221",
+      "port": 8889,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Finland",
+      "city": "Helsinki",
+      "response_time_ms": 468.61,
       "hunt_score": 50.0
     },
     {
@@ -26875,17 +27018,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "94.26.106.100",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 470.87,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.90",
       "port": 4391,
       "type": "https",
@@ -26927,17 +27059,6 @@
       "country": "Italy",
       "city": "Milan",
       "response_time_ms": 471.34,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "94.26.106.100",
-      "port": 4145,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 471.4,
       "hunt_score": 50.0
     },
     {
@@ -27257,17 +27378,6 @@
       "country": null,
       "city": null,
       "response_time_ms": 474.66,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "77.38.244.214",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Latvia",
-      "city": "Riga",
-      "response_time_ms": 474.7,
       "hunt_score": 50.0
     },
     {
@@ -27601,6 +27711,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "116.203.139.209",
+      "port": 1080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Nuremberg",
+      "response_time_ms": 479.77,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "139.177.229.250",
       "port": 8080,
       "type": "socks4",
@@ -27788,17 +27909,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "94.26.106.100",
-      "port": 1080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 481.94,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "45.186.6.104",
       "port": 3128,
       "type": "https",
@@ -27972,17 +28082,6 @@
       "country": "Hong Kong",
       "city": "Hong Kong",
       "response_time_ms": 484.14,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "216.49.115.7",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Huntingburg",
-      "response_time_ms": 484.21,
       "hunt_score": 50.0
     },
     {
@@ -28756,28 +28855,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "197.164.101.14",
-      "port": 1976,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Egypt",
-      "city": "Cairo",
-      "response_time_ms": 494.98,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "79.110.202.131",
-      "port": 8081,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Poland",
-      "city": "Wroclaw",
-      "response_time_ms": 495.05,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.165.213",
       "port": 20076,
       "type": "https",
@@ -29086,14 +29163,14 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "74.208.5.246",
-      "port": 3128,
+      "ip": "178.140.3.161",
+      "port": 5678,
       "type": "https",
       "source": "repository:heads/main",
       "repository": "heads/main",
-      "country": "United States",
-      "city": "Kansas City",
-      "response_time_ms": 499.16,
+      "country": "Russia",
+      "city": "Moscow",
+      "response_time_ms": 499.19,
       "hunt_score": 50.0
     },
     {
@@ -29369,6 +29446,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 501.75,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "31.10.83.158",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Ramenskoye",
+      "response_time_ms": 501.89,
       "hunt_score": 50.0
     },
     {
@@ -29680,6 +29768,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "176.106.241.50",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Mytishchi",
+      "response_time_ms": 505.15,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "37.252.11.78",
       "port": 80,
       "type": "socks5",
@@ -29721,6 +29820,17 @@
       "country": "China",
       "city": "Shenzhen",
       "response_time_ms": 505.49,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "213.131.85.28",
+      "port": 1976,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Egypt",
+      "city": "An N\u016bb\u0101r\u012byah",
+      "response_time_ms": 505.69,
       "hunt_score": 50.0
     },
     {
@@ -29864,17 +29974,6 @@
       "country": "Argentina",
       "city": "Villa \u00c1ngela",
       "response_time_ms": 506.85,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "31.148.207.153",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Ukraine",
-      "city": "Khmelnytskyi",
-      "response_time_ms": 506.92,
       "hunt_score": 50.0
     },
     {
@@ -30139,6 +30238,17 @@
       "country": "Argentina",
       "city": "Villa \u00c1ngela",
       "response_time_ms": 508.94,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "91.202.185.69",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Krasnaya Pahra",
+      "response_time_ms": 508.98,
       "hunt_score": 50.0
     },
     {
@@ -30472,6 +30582,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "176.101.220.90",
+      "port": 8090,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Ukraine",
+      "city": "Dnipro",
+      "response_time_ms": 511.56,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "67.43.236.20",
       "port": 2077,
       "type": "https",
@@ -30604,17 +30725,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "185.191.239.248",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Switzerland",
-      "city": "Wetzikon",
-      "response_time_ms": 512.89,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "95.181.167.199",
       "port": 1080,
       "type": "https",
@@ -30645,6 +30755,17 @@
       "country": "Japan",
       "city": "Tokyo",
       "response_time_ms": 513.34,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "115.239.234.43",
+      "port": 7302,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "China",
+      "city": "Beijing",
+      "response_time_ms": 513.4,
       "hunt_score": 50.0
     },
     {
@@ -31052,6 +31173,17 @@
       "country": "Hungary",
       "city": "Budapest",
       "response_time_ms": 518.57,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "213.131.85.28",
+      "port": 1981,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Egypt",
+      "city": "An N\u016bb\u0101r\u012byah",
+      "response_time_ms": 518.71,
       "hunt_score": 50.0
     },
     {
@@ -31484,6 +31616,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "188.191.165.159",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Ramenskoye",
+      "response_time_ms": 523.34,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "51.96.154.142",
       "port": 8080,
       "type": "socks5",
@@ -31803,17 +31946,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "167.99.3.26",
-      "port": 5180,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "North Bergen",
-      "response_time_ms": 527.35,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "190.2.134.118",
       "port": 14617,
       "type": "https",
@@ -31957,6 +32089,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "217.52.247.87",
+      "port": 1976,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Egypt",
+      "city": "Giza",
+      "response_time_ms": 529.15,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.165.147",
       "port": 50277,
       "type": "https",
@@ -31976,6 +32119,17 @@
       "country": "Vietnam",
       "city": "Hanoi",
       "response_time_ms": 529.37,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "77.38.244.214",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Latvia",
+      "city": "Riga",
+      "response_time_ms": 529.38,
       "hunt_score": 50.0
     },
     {
@@ -32221,6 +32375,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "91.202.5.45",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "The Netherlands",
+      "city": "Haarlem",
+      "response_time_ms": 532.72,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.165.78",
       "port": 8104,
       "type": "https",
@@ -32294,17 +32459,6 @@
       "repository": "heads/main",
       "country": null,
       "city": null,
-      "response_time_ms": 534.17,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "176.106.241.50",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Mytishchi",
       "response_time_ms": 534.17,
       "hunt_score": 50.0
     },
@@ -32437,6 +32591,17 @@
       "repository": "heads/main",
       "country": "Switzerland",
       "city": "Zurich",
+      "response_time_ms": 535.86,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "18.163.182.106",
+      "port": 55345,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
       "response_time_ms": 535.86,
       "hunt_score": 50.0
     },
@@ -33277,17 +33442,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "176.101.220.90",
-      "port": 8090,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Ukraine",
-      "city": "Dnipro",
-      "response_time_ms": 546.41,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.168.77",
       "port": 53136,
       "type": "https",
@@ -33464,17 +33618,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "108.131.152.118",
-      "port": 41820,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Ireland",
-      "city": "Dublin",
-      "response_time_ms": 549.27,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.165.78",
       "port": 20114,
       "type": "https",
@@ -33516,17 +33659,6 @@
       "country": "Morocco",
       "city": "Temara",
       "response_time_ms": 549.62,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "188.127.227.240",
-      "port": 3129,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Moscow",
-      "response_time_ms": 549.63,
       "hunt_score": 50.0
     },
     {
@@ -33780,17 +33912,6 @@
       "country": "China",
       "city": "Beijing",
       "response_time_ms": 551.89,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "31.10.83.158",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Ramenskoye",
-      "response_time_ms": 552.02,
       "hunt_score": 50.0
     },
     {
@@ -34212,6 +34333,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "139.162.78.109",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Japan",
+      "city": "Tokyo",
+      "response_time_ms": 558.32,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "67.43.228.253",
       "port": 32919,
       "type": "https",
@@ -34509,17 +34641,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "91.202.185.69",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Krasnaya Pahra",
-      "response_time_ms": 562.68,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.94",
       "port": 5385,
       "type": "https",
@@ -34751,17 +34872,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "2.59.43.253",
-      "port": 22222,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "St Petersburg",
-      "response_time_ms": 565.47,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "41.128.72.71",
       "port": 1976,
       "type": "https",
@@ -34880,6 +34990,17 @@
       "country": "United States",
       "city": "Washington",
       "response_time_ms": 567.18,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "16.176.232.186",
+      "port": 3400,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Australia",
+      "city": "Sydney",
+      "response_time_ms": 567.2,
       "hunt_score": 50.0
     },
     {
@@ -35048,17 +35169,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "193.255.128.87",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "T\u00fcrkiye",
-      "city": "Mezitli",
-      "response_time_ms": 569.15,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "62.162.193.125",
       "port": 8081,
       "type": "https",
@@ -35114,14 +35224,14 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "187.102.219.32",
-      "port": 999,
+      "ip": "185.186.143.20",
+      "port": 9001,
       "type": "https",
       "source": "repository:heads/main",
       "repository": "heads/main",
-      "country": "Argentina",
-      "city": "Eldorado",
-      "response_time_ms": 570.29,
+      "country": "Russia",
+      "city": "Moscow",
+      "response_time_ms": 570.15,
       "hunt_score": 50.0
     },
     {
@@ -35543,6 +35653,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "217.25.89.143",
+      "port": 2947,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "St Petersburg",
+      "response_time_ms": 576.81,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "78.46.126.95",
       "port": 3000,
       "type": "socks4",
@@ -35631,17 +35752,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "18.163.182.106",
-      "port": 55345,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Hong Kong",
-      "city": "Hong Kong",
-      "response_time_ms": 578.05,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "94.183.236.9",
       "port": 1080,
       "type": "https",
@@ -35683,6 +35793,17 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 579.12,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "185.224.11.59",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Samara",
+      "response_time_ms": 579.27,
       "hunt_score": 50.0
     },
     {
@@ -35782,6 +35903,17 @@
       "country": "Sweden",
       "city": "Stockholm",
       "response_time_ms": 581.85,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "193.255.128.87",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "T\u00fcrkiye",
+      "city": "Mezitli",
+      "response_time_ms": 582.57,
       "hunt_score": 50.0
     },
     {
@@ -35983,6 +36115,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "185.186.143.190",
+      "port": 9001,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Moscow",
+      "response_time_ms": 585.2,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.164.178",
       "port": 22869,
       "type": "https",
@@ -36068,17 +36211,6 @@
       "country": "Iran",
       "city": "Tehran",
       "response_time_ms": 586.83,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "217.25.89.143",
-      "port": 2947,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "St Petersburg",
-      "response_time_ms": 587.06,
       "hunt_score": 50.0
     },
     {
@@ -36291,17 +36423,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "188.191.165.159",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Ramenskoye",
-      "response_time_ms": 588.9,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.228.250",
       "port": 27443,
       "type": "https",
@@ -36332,17 +36453,6 @@
       "country": "China",
       "city": "Nanjing",
       "response_time_ms": 588.96,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "95.66.138.21",
-      "port": 8880,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Gus'-Khrustal'nyy",
-      "response_time_ms": 589.27,
       "hunt_score": 50.0
     },
     {
@@ -36841,6 +36951,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "95.66.138.21",
+      "port": 8880,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russian Federation",
+      "city": "Vladimir",
+      "response_time_ms": 594.99,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.95.206.224",
       "port": 45230,
       "type": "https",
@@ -36959,6 +37080,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 596.16,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "106.249.44.10",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "South Korea",
+      "city": "Anyang-si",
+      "response_time_ms": 596.25,
       "hunt_score": 50.0
     },
     {
@@ -37699,17 +37831,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "185.186.143.20",
-      "port": 9001,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Moscow",
-      "response_time_ms": 607.39,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.170.70",
       "port": 34810,
       "type": "https",
@@ -37974,17 +38095,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "185.235.16.12",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Syria",
-      "city": "Damascus",
-      "response_time_ms": 612.65,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.228.253",
       "port": 24437,
       "type": "https",
@@ -38095,28 +38205,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "185.186.143.190",
-      "port": 9001,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Moscow",
-      "response_time_ms": 614.42,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "34.43.46.91",
-      "port": 443,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Mountain View",
-      "response_time_ms": 614.52,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "104.199.125.151",
       "port": 3128,
       "type": "socks4",
@@ -38216,17 +38304,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "185.224.11.59",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Samara",
-      "response_time_ms": 616.11,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.228.251",
       "port": 31277,
       "type": "https",
@@ -38301,17 +38378,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 617.71,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "128.199.202.122",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Singapore",
-      "city": "Singapore",
-      "response_time_ms": 617.73,
       "hunt_score": 50.0
     },
     {
@@ -38854,17 +38920,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "203.86.122.227",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Hong Kong",
-      "city": "Hong Kong",
-      "response_time_ms": 624.5,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "217.24.162.52",
       "port": 8080,
       "type": "https",
@@ -38972,6 +39027,17 @@
       "country": "Netherlands",
       "city": "Utrecht",
       "response_time_ms": 626.13,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "56.112.92.32",
+      "port": 40066,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Canada",
+      "city": "Calgary",
+      "response_time_ms": 626.19,
       "hunt_score": 50.0
     },
     {
@@ -39140,6 +39206,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "93.171.157.249",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Moscow",
+      "response_time_ms": 629.37,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "41.128.90.52",
       "port": 1981,
       "type": "https",
@@ -39225,17 +39302,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 630.05,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "109.224.242.211",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "T\u00fcrkiye",
-      "city": "Reyhanl\u0131",
-      "response_time_ms": 630.11,
       "hunt_score": 50.0
     },
     {
@@ -39965,17 +40031,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "193.255.128.214",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "T\u00fcrkiye",
-      "city": "Mezitli",
-      "response_time_ms": 640.5,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.228.250",
       "port": 23199,
       "type": "https",
@@ -40570,6 +40625,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "34.43.46.91",
+      "port": 443,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Mountain View",
+      "response_time_ms": 647.51,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "144.124.251.24",
       "port": 10064,
       "type": "https",
@@ -40658,6 +40724,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "185.235.16.12",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Syria",
+      "city": "Damascus",
+      "response_time_ms": 648.53,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.160.92",
       "port": 22445,
       "type": "https",
@@ -40688,6 +40765,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 648.95,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "46.35.9.110",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "France",
+      "city": "Paris",
+      "response_time_ms": 649.18,
       "hunt_score": 50.0
     },
     {
@@ -40966,17 +41054,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "134.209.29.120",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United Kingdom",
-      "city": "London",
-      "response_time_ms": 651.66,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "35.243.1.4",
       "port": 10054,
       "type": "https",
@@ -41018,6 +41095,17 @@
       "country": "Russian Federation",
       "city": "Moscow",
       "response_time_ms": 652.09,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "187.245.214.245",
+      "port": 999,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Mexico",
+      "city": "Las Margaritas",
+      "response_time_ms": 652.14,
       "hunt_score": 50.0
     },
     {
@@ -41128,6 +41216,17 @@
       "country": "United States",
       "city": "Phoenix",
       "response_time_ms": 653.86,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "139.59.1.14",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "India",
+      "city": "Bengaluru",
+      "response_time_ms": 653.94,
       "hunt_score": 50.0
     },
     {
@@ -41461,17 +41560,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "116.203.139.209",
-      "port": 1080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Nuremberg",
-      "response_time_ms": 657.7,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.90",
       "port": 11629,
       "type": "https",
@@ -41491,6 +41579,17 @@
       "country": "Japan",
       "city": "Tokyo",
       "response_time_ms": 657.78,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "45.186.23.2",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Argentina",
+      "city": "Sampacho",
+      "response_time_ms": 657.81,
       "hunt_score": 50.0
     },
     {
@@ -41743,17 +41842,6 @@
       "repository": "heads/main",
       "country": "Canada",
       "city": "Montreal",
-      "response_time_ms": 662.06,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "185.76.242.207",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Kemerovo",
       "response_time_ms": 662.06,
       "hunt_score": 50.0
     },
@@ -43210,6 +43298,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "203.86.122.227",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "response_time_ms": 676.32,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "43.167.211.139",
       "port": 6006,
       "type": "https",
@@ -43364,17 +43463,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "93.171.157.249",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Russia",
-      "city": "Moscow",
-      "response_time_ms": 677.98,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "103.166.91.138",
       "port": 8090,
       "type": "https",
@@ -43394,17 +43482,6 @@
       "country": "Netherlands",
       "city": "Naaldwijk",
       "response_time_ms": 678.13,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "20.235.56.94",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Chennai",
-      "response_time_ms": 678.33,
       "hunt_score": 50.0
     },
     {
@@ -43650,6 +43727,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "34.207.102.197",
+      "port": 12662,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 680.6,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "103.124.139.140",
       "port": 8080,
       "type": "https",
@@ -43669,17 +43757,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 680.75,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "45.186.23.2",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Argentina",
-      "city": "Sampacho",
-      "response_time_ms": 680.87,
       "hunt_score": 50.0
     },
     {
@@ -44871,17 +44948,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "221.153.92.39",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "South Korea",
-      "city": "Anyang-si",
-      "response_time_ms": 693.67,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "174.138.161.202",
       "port": 56571,
       "type": "https",
@@ -45055,17 +45121,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 695.26,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "139.59.1.14",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Bengaluru",
-      "response_time_ms": 695.29,
       "hunt_score": 50.0
     },
     {
@@ -45267,17 +45322,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "65.108.159.129",
-      "port": 1080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Finland",
-      "city": "Helsinki",
-      "response_time_ms": 697.45,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "43.167.236.6",
       "port": 6006,
       "type": "https",
@@ -45352,17 +45396,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 698.6,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "193.255.128.58",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "T\u00fcrkiye",
-      "city": "Mezitli",
-      "response_time_ms": 698.94,
       "hunt_score": 50.0
     },
     {
@@ -45784,17 +45817,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "193.255.128.232",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Turkey",
-      "city": "Mersin",
-      "response_time_ms": 705.73,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "157.175.152.104",
       "port": 10013,
       "type": "socks4",
@@ -45880,17 +45902,6 @@
       "country": "Indonesia",
       "city": "Tangerang",
       "response_time_ms": 706.8,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "187.102.219.42",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Argentina",
-      "city": "Eldorado",
-      "response_time_ms": 707.08,
       "hunt_score": 50.0
     },
     {
@@ -46422,17 +46433,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "119.194.72.67",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "South Korea",
-      "city": "Pyeongtaek-si",
-      "response_time_ms": 714.9,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "131.153.163.28",
       "port": 31816,
       "type": "https",
@@ -46906,17 +46906,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "45.160.14.33",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Chile",
-      "city": "Lampa",
-      "response_time_ms": 720.17,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "188.246.226.126",
       "port": 11326,
       "type": "https",
@@ -47060,17 +47049,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "122.116.125.115",
-      "port": 8888,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Taiwan",
-      "city": "Taipei",
-      "response_time_ms": 721.75,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "38.211.35.235",
       "port": 999,
       "type": "https",
@@ -47156,6 +47134,17 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 722.65,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "58.214.243.91",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Wuxi",
+      "response_time_ms": 722.71,
       "hunt_score": 50.0
     },
     {
@@ -47698,17 +47687,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "182.155.254.159",
-      "port": 80,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "Taiwan",
-      "city": "Taichung",
-      "response_time_ms": 728.8,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "35.183.25.134",
       "port": 45,
       "type": "socks5",
@@ -47816,17 +47794,6 @@
       "country": "United States",
       "city": "Washington",
       "response_time_ms": 730.12,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "112.184.234.229",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "South Korea",
-      "city": "Taebaek-si",
-      "response_time_ms": 730.15,
       "hunt_score": 50.0
     },
     {
@@ -48358,6 +48325,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "49.156.44.117",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 737.75,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "174.138.161.205",
       "port": 56414,
       "type": "https",
@@ -48509,6 +48487,17 @@
       "country": "Hungary",
       "city": "Kecskemet",
       "response_time_ms": 740.92,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "128.199.202.122",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Singapore",
+      "city": "Singapore",
+      "response_time_ms": 740.94,
       "hunt_score": 50.0
     },
     {
@@ -48732,6 +48721,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "109.194.34.246",
+      "port": 8082,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Tomsk",
+      "response_time_ms": 744.38,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "43.203.140.58",
       "port": 16230,
       "type": "https",
@@ -48817,17 +48817,6 @@
       "country": "South Korea",
       "city": "W\u014fnju",
       "response_time_ms": 745.15,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "167.99.3.26",
-      "port": 6860,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "North Bergen",
-      "response_time_ms": 745.2,
       "hunt_score": 50.0
     },
     {
@@ -48996,6 +48985,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "123.57.213.24",
+      "port": 3539,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Beijing",
+      "response_time_ms": 748.66,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "38.55.107.254",
       "port": 6005,
       "type": "https",
@@ -49095,14 +49095,14 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "38.51.87.154",
-      "port": 3128,
+      "ip": "54.117.6.131",
+      "port": 8282,
       "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Argentina",
-      "city": "Santiago del Estero",
-      "response_time_ms": 749.6,
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "South Korea",
+      "city": "Incheon",
+      "response_time_ms": 749.4,
       "hunt_score": 50.0
     },
     {
@@ -49931,17 +49931,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "58.214.243.91",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Wuxi",
-      "response_time_ms": 762.2,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "167.71.199.141",
       "port": 3128,
       "type": "https",
@@ -50217,6 +50206,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "187.245.214.244",
+      "port": 999,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Mexico",
+      "city": "Las Margaritas",
+      "response_time_ms": 765.89,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.164.178",
       "port": 28235,
       "type": "https",
@@ -50401,6 +50401,17 @@
       "country": "Hong Kong",
       "city": "Hong Kong",
       "response_time_ms": 768.31,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "122.116.125.115",
+      "port": 8888,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Taiwan",
+      "city": "Taipei",
+      "response_time_ms": 768.46,
       "hunt_score": 50.0
     },
     {
@@ -50610,6 +50621,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 772.41,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "182.155.254.159",
+      "port": 80,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Taiwan",
+      "city": "Taichung",
+      "response_time_ms": 772.61,
       "hunt_score": 50.0
     },
     {
@@ -51163,6 +51185,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "220.116.142.217",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "South Korea",
+      "city": "Nowon-gu",
+      "response_time_ms": 780.58,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "15.160.151.84",
       "port": 8051,
       "type": "socks5",
@@ -51379,6 +51412,17 @@
       "repository": "heads/main",
       "country": "China",
       "city": "Beijing",
+      "response_time_ms": 782.86,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "116.203.139.209",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Nuremberg",
       "response_time_ms": 782.86,
       "hunt_score": 50.0
     },
@@ -51867,6 +51911,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "98.81.204.137",
+      "port": 9459,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 788.35,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "88.218.92.64",
       "port": 3128,
       "type": "https",
@@ -51886,6 +51941,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 788.7,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "119.194.72.67",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "South Korea",
+      "city": "Pyeongtaek-si",
+      "response_time_ms": 788.76,
       "hunt_score": 50.0
     },
     {
@@ -52062,6 +52128,17 @@
       "country": "China",
       "city": "Nanjing",
       "response_time_ms": 790.93,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "175.210.254.155",
+      "port": 80,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "South Korea",
+      "city": "Guro-gu",
+      "response_time_ms": 791.09,
       "hunt_score": 50.0
     },
     {
@@ -52274,6 +52351,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "31.59.40.236",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Kansas City",
+      "response_time_ms": 794.16,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "43.167.160.12",
       "port": 6006,
       "type": "https",
@@ -52348,6 +52436,17 @@
       "country": "United States",
       "city": "Phoenix",
       "response_time_ms": 795.81,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "196.1.93.10",
+      "port": 80,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Senegal",
+      "city": "Dakar",
+      "response_time_ms": 795.96,
       "hunt_score": 50.0
     },
     {
@@ -52435,6 +52534,17 @@
       "repository": "heads/main",
       "country": "Hong Kong",
       "city": "Hong Kong",
+      "response_time_ms": 796.86,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "201.4.64.239",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Turkey",
+      "city": "Adana",
       "response_time_ms": 796.86,
       "hunt_score": 50.0
     },
@@ -52645,6 +52755,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 800.85,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "43.166.137.178",
+      "port": 8888,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "United States",
+      "city": "Ashburn",
+      "response_time_ms": 800.98,
       "hunt_score": 50.0
     },
     {
@@ -53198,6 +53319,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "112.184.234.229",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "South Korea",
+      "city": "Seongnam-si",
+      "response_time_ms": 806.74,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "54.46.48.167",
       "port": 6845,
       "type": "https",
@@ -53616,6 +53748,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "47.52.223.161",
+      "port": 5872,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "response_time_ms": 813.3,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "18.166.56.240",
       "port": 17684,
       "type": "https",
@@ -53800,6 +53943,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 816.08,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "43.161.236.252",
+      "port": 8888,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "response_time_ms": 816.24,
       "hunt_score": 50.0
     },
     {
@@ -54229,17 +54383,6 @@
       "country": "United States",
       "city": "Tempe",
       "response_time_ms": 822.65,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "175.107.30.126",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Pakistan",
-      "city": "Lahore",
-      "response_time_ms": 822.75,
       "hunt_score": 50.0
     },
     {
@@ -54779,6 +54922,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 828.06,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "185.76.242.207",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Russia",
+      "city": "Kemerovo",
+      "response_time_ms": 828.09,
       "hunt_score": 50.0
     },
     {
@@ -55343,17 +55497,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "203.19.38.114",
-      "port": 1080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Hong Kong",
-      "city": "Hong Kong",
-      "response_time_ms": 834.75,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "13.59.113.45",
       "port": 55774,
       "type": "socks5",
@@ -55497,17 +55640,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "134.209.29.120",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United Kingdom",
-      "city": "London",
-      "response_time_ms": 836.2,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.236.20",
       "port": 21245,
       "type": "https",
@@ -55604,17 +55736,6 @@
       "country": "China",
       "city": "Nanjing",
       "response_time_ms": 837.21,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "206.135.7.154",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Mexico",
-      "city": "Xonacatlan",
-      "response_time_ms": 837.23,
       "hunt_score": 50.0
     },
     {
@@ -56901,17 +57022,6 @@
       "repository": "heads/main",
       "country": "United States",
       "city": "Phoenix",
-      "response_time_ms": 853.36,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.231.78.36",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Hyderabad",
       "response_time_ms": 853.36,
       "hunt_score": 50.0
     },
@@ -58225,17 +58335,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "120.55.240.71",
-      "port": 8647,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Hangzhou",
-      "response_time_ms": 867.74,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "212.8.248.229",
       "port": 11807,
       "type": "https",
@@ -58808,17 +58907,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "58.254.153.146",
-      "port": 17981,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Guangzhou",
-      "response_time_ms": 872.34,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.165.126",
       "port": 3128,
       "type": "https",
@@ -58871,17 +58959,6 @@
       "country": "Germany",
       "city": "Falkenstein",
       "response_time_ms": 872.84,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "45.194.41.70",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Mumbai",
-      "response_time_ms": 873.11,
       "hunt_score": 50.0
     },
     {
@@ -60194,17 +60271,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "45.194.41.231",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Mumbai",
-      "response_time_ms": 882.1,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "139.59.37.18",
       "port": 3128,
       "type": "https",
@@ -60447,6 +60513,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "193.255.128.232",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "T\u00fcrkiye",
+      "city": "Mezitli",
+      "response_time_ms": 882.94,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.165.137",
       "port": 3128,
       "type": "socks4",
@@ -60565,6 +60642,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 883.64,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "193.255.128.225",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "T\u00fcrkiye",
+      "city": "Mezitli",
+      "response_time_ms": 883.81,
       "hunt_score": 50.0
     },
     {
@@ -61030,6 +61118,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "193.255.128.214",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "T\u00fcrkiye",
+      "city": "Mezitli",
+      "response_time_ms": 886.23,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "202.150.89.246",
       "port": 3128,
       "type": "https",
@@ -61125,6 +61224,17 @@
       "repository": "Proxy-List/main",
       "country": "Singapore",
       "city": "Singapore",
+      "response_time_ms": 886.85,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "193.255.128.58",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "T\u00fcrkiye",
+      "city": "Mezitli",
       "response_time_ms": 886.85,
       "hunt_score": 50.0
     },
@@ -61624,6 +61734,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "203.19.38.114",
+      "port": 1080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Hong Kong",
+      "city": "Hong Kong",
+      "response_time_ms": 889.32,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "40.192.14.136",
       "port": 9390,
       "type": "socks5",
@@ -61697,6 +61818,17 @@
       "repository": "heads/main",
       "country": "Singapore",
       "city": "Singapore",
+      "response_time_ms": 889.56,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "97.74.87.226",
+      "port": 80,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Japan",
+      "city": "Chiba",
       "response_time_ms": 889.56,
       "hunt_score": 50.0
     },
@@ -62493,6 +62625,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "103.231.78.36",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "India",
+      "city": "Hyderabad",
+      "response_time_ms": 892.3,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "203.95.196.36",
       "port": 8080,
       "type": "https",
@@ -62680,17 +62823,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "45.194.41.103",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Mumbai",
-      "response_time_ms": 893.19,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.165.112",
       "port": 3128,
       "type": "https",
@@ -62820,6 +62952,17 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 893.72,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "121.41.109.117",
+      "port": 8888,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Hangzhou",
+      "response_time_ms": 893.74,
       "hunt_score": 50.0
     },
     {
@@ -63428,17 +63571,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "180.191.22.153",
-      "port": 8081,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Philippines",
-      "city": "Cabanatuan City",
-      "response_time_ms": 896.45,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.154.7",
       "port": 3128,
       "type": "https",
@@ -63579,6 +63711,17 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 897.19,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "180.191.125.194",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Philippines",
+      "city": "San Jose del Monte",
+      "response_time_ms": 897.21,
       "hunt_score": 50.0
     },
     {
@@ -64129,6 +64272,17 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 899.69,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "101.132.222.120",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Shanghai",
+      "response_time_ms": 899.7,
       "hunt_score": 50.0
     },
     {
@@ -66706,17 +66860,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "114.55.168.172",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Hangzhou",
-      "response_time_ms": 908.86,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "157.180.121.252",
       "port": 59505,
       "type": "socks5",
@@ -66736,17 +66879,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 908.9,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "8.138.16.247",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Guangzhou",
-      "response_time_ms": 908.94,
       "hunt_score": 50.0
     },
     {
@@ -67109,17 +67241,6 @@
       "repository": "heads/main",
       "country": "Singapore",
       "city": "Singapore",
-      "response_time_ms": 910.3,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "46.8.252.11",
-      "port": 8123,
-      "type": "https",
-      "source": "repository:main/proxies",
-      "repository": "main/proxies",
-      "country": "Kazakhstan",
-      "city": "Karaganda",
       "response_time_ms": 910.3,
       "hunt_score": 50.0
     },
@@ -67597,6 +67718,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "39.175.75.53",
+      "port": 30001,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Hangzhou",
+      "response_time_ms": 911.75,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.144.65",
       "port": 3128,
       "type": "https",
@@ -67993,17 +68125,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "91.107.248.7",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt Am Main",
-      "response_time_ms": 912.95,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.164.178",
       "port": 31285,
       "type": "https",
@@ -68224,17 +68345,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "47.103.30.64",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Shanghai",
-      "response_time_ms": 913.58,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.154.56",
       "port": 3128,
       "type": "socks4",
@@ -68265,17 +68375,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 913.67,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "60.187.246.47",
-      "port": 8085,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Shaoxing",
-      "response_time_ms": 913.75,
       "hunt_score": 50.0
     },
     {
@@ -68609,6 +68708,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "196.251.131.85",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "South Africa",
+      "city": "Johannesburg",
+      "response_time_ms": 914.8,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.152.127",
       "port": 3128,
       "type": "https",
@@ -68617,17 +68727,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 914.9,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "120.26.0.11",
-      "port": 8880,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Hangzhou",
-      "response_time_ms": 914.91,
       "hunt_score": 50.0
     },
     {
@@ -68683,6 +68782,17 @@
       "country": "Cambodia",
       "city": "Phnom Penh",
       "response_time_ms": 915.14,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "45.194.46.80",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "India",
+      "city": "Noida",
+      "response_time_ms": 915.22,
       "hunt_score": 50.0
     },
     {
@@ -68983,6 +69093,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "129.226.93.232",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Singapore",
+      "city": "Singapore",
+      "response_time_ms": 916.12,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "113.173.78.217",
       "port": 30001,
       "type": "https",
@@ -69002,17 +69123,6 @@
       "country": "Colombia",
       "city": "Bogot\u00e1",
       "response_time_ms": 916.2,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "134.209.29.120",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United Kingdom",
-      "city": "London",
-      "response_time_ms": 916.22,
       "hunt_score": 50.0
     },
     {
@@ -69225,6 +69335,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "47.103.30.64",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Shanghai",
+      "response_time_ms": 917.09,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.146.140",
       "port": 3128,
       "type": "https",
@@ -69434,17 +69555,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "106.14.104.209",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Shanghai",
-      "response_time_ms": 917.57,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.151.228",
       "port": 3128,
       "type": "https",
@@ -69463,17 +69573,6 @@
       "repository": "Proxy-List/main",
       "country": "Singapore",
       "city": "Singapore",
-      "response_time_ms": 917.63,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "203.95.198.166",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
       "response_time_ms": 917.63,
       "hunt_score": 50.0
     },
@@ -70157,17 +70256,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 920.56,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "39.175.75.53",
-      "port": 30001,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Hangzhou",
-      "response_time_ms": 920.62,
       "hunt_score": 50.0
     },
     {
@@ -72019,6 +72107,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "114.55.168.172",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Hangzhou",
+      "response_time_ms": 928.26,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.144.21",
       "port": 3128,
       "type": "https",
@@ -72085,17 +72184,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.216.51.2",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
-      "response_time_ms": 928.64,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "103.161.151.114",
       "port": 80,
       "type": "https",
@@ -72104,6 +72192,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 928.69,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "120.55.240.71",
+      "port": 8647,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Hangzhou",
+      "response_time_ms": 928.74,
       "hunt_score": 50.0
     },
     {
@@ -72932,17 +73031,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "160.25.54.25",
-      "port": 7777,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Banjarmasin",
-      "response_time_ms": 932.47,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.90",
       "port": 8253,
       "type": "https",
@@ -72962,6 +73050,17 @@
       "country": "China",
       "city": "Shanghai",
       "response_time_ms": 932.61,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "20.235.56.94",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "India",
+      "city": "Chennai",
+      "response_time_ms": 932.8,
       "hunt_score": 50.0
     },
     {
@@ -73369,17 +73468,6 @@
       "country": "United States",
       "city": "San Jose",
       "response_time_ms": 934.5,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "203.95.198.191",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
-      "response_time_ms": 934.53,
       "hunt_score": 50.0
     },
     {
@@ -74109,17 +74197,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.27.118.138",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Myanmar",
-      "city": "Yangon",
-      "response_time_ms": 937.25,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "104.129.203.244",
       "port": 11990,
       "type": "https",
@@ -74370,28 +74447,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 938.26,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "160.19.16.54",
-      "port": 8181,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Tanjungbalai",
-      "response_time_ms": 938.31,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "160.22.45.114",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Marisa",
-      "response_time_ms": 938.35,
       "hunt_score": 50.0
     },
     {
@@ -74769,17 +74824,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "176.101.176.9",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:main/proxies",
-      "repository": "main/proxies",
-      "country": "Slovakia",
-      "city": "Topo\u013e\u010dany",
-      "response_time_ms": 939.62,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.145.205",
       "port": 3128,
       "type": "https",
@@ -75055,17 +75099,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "143.42.66.91",
-      "port": 80,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "Singapore",
-      "city": "Singapore",
-      "response_time_ms": 940.85,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.92",
       "port": 30071,
       "type": "https",
@@ -75260,6 +75293,17 @@
       "repository": "heads/main",
       "country": "China",
       "city": "Chaowai",
+      "response_time_ms": 942.09,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "58.254.153.146",
+      "port": 17981,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Guangzhou",
       "response_time_ms": 942.09,
       "hunt_score": 50.0
     },
@@ -76144,6 +76188,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "106.14.104.209",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Shanghai",
+      "response_time_ms": 948.05,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.144.55",
       "port": 3128,
       "type": "https",
@@ -76174,17 +76229,6 @@
       "country": "Switzerland",
       "city": "Zurich",
       "response_time_ms": 948.3,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "115.236.37.105",
-      "port": 2411,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Hangzhou",
-      "response_time_ms": 948.38,
       "hunt_score": 50.0
     },
     {
@@ -76551,17 +76595,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "160.19.146.227",
-      "port": 2022,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Tasikmalaya",
-      "response_time_ms": 950.88,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "62.112.9.233",
       "port": 11701,
       "type": "https",
@@ -76771,17 +76804,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "47.107.108.142",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Shenzhen",
-      "response_time_ms": 952.05,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.164.178",
       "port": 28947,
       "type": "https",
@@ -76823,17 +76845,6 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 952.61,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "185.166.196.14",
-      "port": 8443,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Germany",
-      "city": "Frankfurt am Main",
-      "response_time_ms": 952.64,
       "hunt_score": 50.0
     },
     {
@@ -77416,17 +77427,6 @@
       "repository": "heads/main",
       "country": "Singapore",
       "city": "Singapore",
-      "response_time_ms": 956.51,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.116.82.142",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Indramayu",
       "response_time_ms": 956.51,
       "hunt_score": 50.0
     },
@@ -78509,6 +78509,28 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "47.105.210.152",
+      "port": 9008,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Qingdao",
+      "response_time_ms": 965.08,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "103.65.237.92",
+      "port": 5678,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "response_time_ms": 965.12,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "139.224.74.233",
       "port": 3129,
       "type": "https",
@@ -78583,6 +78605,17 @@
       "country": "Netherlands",
       "city": "Naaldwijk",
       "response_time_ms": 965.87,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "203.95.198.166",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 965.99,
       "hunt_score": 50.0
     },
     {
@@ -79070,17 +79103,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "154.201.127.46",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Noida",
-      "response_time_ms": 970.37,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "157.20.128.237",
       "port": 8080,
       "type": "https",
@@ -79166,6 +79188,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 971.26,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "103.216.51.2",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 971.47,
       "hunt_score": 50.0
     },
     {
@@ -79319,17 +79352,6 @@
       "repository": "PROXY-List/master",
       "country": "India",
       "city": "Mumbai",
-      "response_time_ms": 972.49,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "123.57.0.163",
-      "port": 8888,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Beijing",
       "response_time_ms": 972.49,
       "hunt_score": 50.0
     },
@@ -79598,6 +79620,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "42.96.12.16",
+      "port": 55555,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Vietnam",
+      "city": "Ki\u1ebfn H\u01b0ng",
+      "response_time_ms": 974.74,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "67.43.236.20",
       "port": 19927,
       "type": "https",
@@ -79807,17 +79840,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "153.0.171.163",
-      "port": 8085,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Haikou",
-      "response_time_ms": 976.12,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.164.178",
       "port": 22645,
       "type": "https",
@@ -79891,6 +79913,17 @@
       "repository": "Proxy-List/main",
       "country": "Japan",
       "city": "Tokyo",
+      "response_time_ms": 977.14,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "103.118.47.205",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
       "response_time_ms": 977.14,
       "hunt_score": 50.0
     },
@@ -80170,17 +80203,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "203.95.196.113",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
-      "response_time_ms": 980.29,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "34.237.145.144",
       "port": 80,
       "type": "https",
@@ -80310,17 +80332,6 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 982.17,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "175.100.37.92",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
-      "response_time_ms": 982.22,
       "hunt_score": 50.0
     },
     {
@@ -80489,6 +80500,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "203.95.198.191",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 983.27,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "203.95.198.175",
       "port": 8080,
       "type": "https",
@@ -80530,17 +80552,6 @@
       "country": "Cambodia",
       "city": "Phnom Penh",
       "response_time_ms": 983.68,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "39.106.170.168",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Beijing",
-      "response_time_ms": 984.24,
       "hunt_score": 50.0
     },
     {
@@ -81050,6 +81061,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "39.106.170.168",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Beijing",
+      "response_time_ms": 987.62,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.176.80",
       "port": 3128,
       "type": "https",
@@ -81446,17 +81468,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "195.158.8.123",
-      "port": 3128,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "Uzbekistan",
-      "city": "Tashkent",
-      "response_time_ms": 990.63,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "23.95.197.107",
       "port": 3128,
       "type": "https",
@@ -81575,17 +81586,6 @@
       "country": "Vietnam",
       "city": "Hanoi",
       "response_time_ms": 991.75,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.178.171.183",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Pacitan",
-      "response_time_ms": 991.79,
       "hunt_score": 50.0
     },
     {
@@ -81798,6 +81798,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "103.51.223.133",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "India",
+      "city": "Siliguri",
+      "response_time_ms": 993.99,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "47.82.180.157",
       "port": 3128,
       "type": "https",
@@ -81806,6 +81817,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 994.0,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "50.114.33.47",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 994.03,
       "hunt_score": 50.0
     },
     {
@@ -81993,17 +82015,6 @@
       "country": "Cambodia",
       "city": "Phnom Phen City",
       "response_time_ms": 995.65,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.216.50.11",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
-      "response_time_ms": 995.66,
       "hunt_score": 50.0
     },
     {
@@ -82227,17 +82238,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "154.201.126.245",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Noida",
-      "response_time_ms": 997.78,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "118.71.44.176",
       "port": 2100,
       "type": "https",
@@ -82345,17 +82345,6 @@
       "country": "Georgia",
       "city": "Aghaiani",
       "response_time_ms": 998.15,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "154.201.127.158",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "India",
-      "city": "Dadri",
-      "response_time_ms": 998.25,
       "hunt_score": 50.0
     },
     {
@@ -82469,17 +82458,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.139.212.87",
-      "port": 7890,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Beijing",
-      "response_time_ms": 998.9,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "203.95.196.91",
       "port": 8080,
       "type": "https",
@@ -82488,6 +82466,17 @@
       "country": "Cambodia",
       "city": "Phnom Phen City",
       "response_time_ms": 999.08,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "47.107.108.142",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Shenzhen",
+      "response_time_ms": 999.2,
       "hunt_score": 50.0
     },
     {
@@ -82509,17 +82498,6 @@
       "repository": "heads/main",
       "country": "Vietnam",
       "city": "Hanoi",
-      "response_time_ms": 999.42,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "39.106.165.196",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Beijing",
       "response_time_ms": 999.42,
       "hunt_score": 50.0
     },
@@ -82590,17 +82568,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "157.20.239.161",
-      "port": 9090,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Mojokerto",
-      "response_time_ms": 999.73,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.90",
       "port": 10591,
       "type": "https",
@@ -82667,17 +82634,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "203.95.196.75",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Cambodia",
-      "city": "Phnom Penh",
-      "response_time_ms": 1000.07,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "103.118.44.226",
       "port": 8080,
       "type": "https",
@@ -82686,17 +82642,6 @@
       "country": "Cambodia",
       "city": "Krong Siem Reap",
       "response_time_ms": 1000.23,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "157.66.16.45",
-      "port": 7789,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Indramayu",
-      "response_time_ms": 1000.24,
       "hunt_score": 50.0
     },
     {
@@ -82818,6 +82763,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 1001.55,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "143.42.66.91",
+      "port": 80,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Singapore",
+      "city": "Singapore",
+      "response_time_ms": 1001.56,
       "hunt_score": 50.0
     },
     {
@@ -83195,6 +83151,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "46.122.16.54",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Slovenia",
+      "city": "Pivka",
+      "response_time_ms": 1004.47,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "156.236.75.152",
       "port": 3128,
       "type": "https",
@@ -83401,6 +83368,17 @@
       "country": "Vietnam",
       "city": "Hanoi",
       "response_time_ms": 1006.25,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "39.106.165.196",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Beijing",
+      "response_time_ms": 1006.3,
       "hunt_score": 50.0
     },
     {
@@ -83745,6 +83723,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "103.63.190.72",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 1009.59,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "139.224.111.15",
       "port": 3128,
       "type": "https",
@@ -83918,6 +83907,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 1010.6,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "153.0.171.163",
+      "port": 8085,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Haikou",
+      "response_time_ms": 1010.87,
       "hunt_score": 50.0
     },
     {
@@ -84427,17 +84427,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.158.210.80",
-      "port": 8082,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Babat",
-      "response_time_ms": 1015.66,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "165.225.72.38",
       "port": 10742,
       "type": "https",
@@ -84545,17 +84534,6 @@
       "country": "United States",
       "city": "Los Angeles",
       "response_time_ms": 1016.62,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.126.86.91",
-      "port": 1212,
-      "type": "https",
-      "source": "repository:main/proxies",
-      "repository": "main/proxies",
-      "country": "Indonesia",
-      "city": "Karanganyar",
-      "response_time_ms": 1016.7,
       "hunt_score": 50.0
     },
     {
@@ -84922,6 +84900,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "203.95.196.18",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 1020.22,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "203.95.198.171",
       "port": 8080,
       "type": "https",
@@ -85252,17 +85241,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "160.19.41.43",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Ashland",
-      "response_time_ms": 1022.83,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.236.18",
       "port": 28959,
       "type": "https",
@@ -85315,6 +85293,28 @@
       "country": "China",
       "city": "Guangzhou",
       "response_time_ms": 1023.04,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "44.251.163.66",
+      "port": 7405,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "United States",
+      "city": "Boardman",
+      "response_time_ms": 1023.14,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "103.216.50.11",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 1023.28,
       "hunt_score": 50.0
     },
     {
@@ -85549,17 +85549,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "42.96.12.16",
-      "port": 55555,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Vietnam",
-      "city": "Ki\u1ebfn H\u01b0ng",
-      "response_time_ms": 1024.73,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "145.220.226.189",
       "port": 8080,
       "type": "https",
@@ -85593,17 +85582,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "139.227.221.198",
-      "port": 8085,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Shanghai",
-      "response_time_ms": 1024.97,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "182.138.104.91",
       "port": 80,
       "type": "https",
@@ -85634,17 +85612,6 @@
       "country": "Indonesia",
       "city": "Bekasi",
       "response_time_ms": 1025.13,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.130.116.47",
-      "port": 8085,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Malang",
-      "response_time_ms": 1025.19,
       "hunt_score": 50.0
     },
     {
@@ -86187,17 +86154,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "65.108.159.129",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Finland",
-      "city": "Helsinki",
-      "response_time_ms": 1030.39,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "47.82.145.204",
       "port": 3128,
       "type": "https",
@@ -86451,6 +86407,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "176.111.37.5",
+      "port": 39811,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Hong Kong",
+      "city": "Tsim Sha Tsui",
+      "response_time_ms": 1032.66,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "171.238.101.122",
       "port": 2107,
       "type": "https",
@@ -86558,6 +86525,17 @@
       "country": "Bangladesh",
       "city": "Nagar Naluakot",
       "response_time_ms": 1033.73,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "203.95.196.113",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 1033.74,
       "hunt_score": 50.0
     },
     {
@@ -87430,6 +87408,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "139.227.221.198",
+      "port": 8085,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Shanghai",
+      "response_time_ms": 1042.18,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "67.43.228.250",
       "port": 15413,
       "type": "https",
@@ -87867,6 +87856,17 @@
       "country": "India",
       "city": "Mumbai",
       "response_time_ms": 1047.72,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "123.56.232.96",
+      "port": 9998,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Beijing",
+      "response_time_ms": 1048.11,
       "hunt_score": 50.0
     },
     {
@@ -88695,6 +88695,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "31.58.57.82",
+      "port": 1111,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Indonesia",
+      "city": "Bekasi",
+      "response_time_ms": 1055.87,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "131.153.163.162",
       "port": 34309,
       "type": "socks5",
@@ -88867,6 +88878,17 @@
       "repository": "heads/main",
       "country": "Singapore",
       "city": "Singapore",
+      "response_time_ms": 1057.31,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "91.107.248.7",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt Am Main",
       "response_time_ms": 1057.31,
       "hunt_score": 50.0
     },
@@ -89267,6 +89289,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "115.127.31.66",
+      "port": 8080,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Bangladesh",
+      "city": "Dhaka",
+      "response_time_ms": 1061.18,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "165.225.72.38",
       "port": 11691,
       "type": "https",
@@ -89564,6 +89597,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "39.129.25.66",
+      "port": 8060,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Kunming",
+      "response_time_ms": 1064.1,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "93.190.139.87",
       "port": 12547,
       "type": "https",
@@ -89729,6 +89773,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "203.95.196.75",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 1066.01,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "3.122.235.189",
       "port": 9048,
       "type": "socks5",
@@ -89759,6 +89814,17 @@
       "country": "Mexico",
       "city": "Zempoala",
       "response_time_ms": 1066.35,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "123.57.0.163",
+      "port": 8888,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Beijing",
+      "response_time_ms": 1066.36,
       "hunt_score": 50.0
     },
     {
@@ -89949,17 +90015,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "45.198.32.223",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:main/proxies",
-      "repository": "main/proxies",
-      "country": "Indonesia",
-      "city": "Weleri",
-      "response_time_ms": 1068.51,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "84.54.163.61",
       "port": 8080,
       "type": "https",
@@ -90081,6 +90136,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "187.102.219.64",
+      "port": 999,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Argentina",
+      "city": "Eldorado",
+      "response_time_ms": 1070.0,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "43.133.21.105",
       "port": 6006,
       "type": "https",
@@ -90177,6 +90243,17 @@
       "country": null,
       "city": null,
       "response_time_ms": 1070.64,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "201.150.6.201",
+      "port": 8081,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Mexico",
+      "city": "Monterrey",
+      "response_time_ms": 1070.66,
       "hunt_score": 50.0
     },
     {
@@ -90815,6 +90892,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 1077.5,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "103.179.84.185",
+      "port": 8089,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Indonesia",
+      "city": "Boyolali",
+      "response_time_ms": 1077.63,
       "hunt_score": 50.0
     },
     {
@@ -91764,17 +91852,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "162.4.154.10",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Belajen",
-      "response_time_ms": 1088.97,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "72.10.160.173",
       "port": 25985,
       "type": "https",
@@ -91794,17 +91871,6 @@
       "country": "China",
       "city": "Shanghai",
       "response_time_ms": 1089.35,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "38.44.17.142",
-      "port": 999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Dominican Republic",
-      "city": "Yamas\u00e1",
-      "response_time_ms": 1089.5,
       "hunt_score": 50.0
     },
     {
@@ -91860,6 +91926,17 @@
       "country": "China",
       "city": "Beijing",
       "response_time_ms": 1090.01,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "102.0.42.136",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Kenya",
+      "city": "Ukunda",
+      "response_time_ms": 1090.03,
       "hunt_score": 50.0
     },
     {
@@ -91992,6 +92069,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 1091.62,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "103.92.218.121",
+      "port": 9514,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Bangladesh",
+      "city": "Feni",
+      "response_time_ms": 1091.78,
       "hunt_score": 50.0
     },
     {
@@ -92413,17 +92501,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "49.151.127.10",
-      "port": 5050,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Philippines",
-      "city": "Baguio City",
-      "response_time_ms": 1096.73,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "116.107.98.136",
       "port": 10014,
       "type": "https",
@@ -92487,17 +92564,6 @@
       "country": "China",
       "city": "Guangzhou",
       "response_time_ms": 1096.92,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.146.54.6",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bangladesh",
-      "city": "Tongi",
-      "response_time_ms": 1096.95,
       "hunt_score": 50.0
     },
     {
@@ -92820,17 +92886,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "201.4.69.164",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "Turkey",
-      "city": "Kilis",
-      "response_time_ms": 1101.45,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "196.251.131.92",
       "port": 8080,
       "type": "https",
@@ -93150,17 +93205,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.146.54.25",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bangladesh",
-      "city": "Tongi",
-      "response_time_ms": 1105.64,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.236.20",
       "port": 20133,
       "type": "https",
@@ -93169,17 +93213,6 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 1105.69,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "125.25.167.132",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Thailand",
-      "city": "Bangkok",
-      "response_time_ms": 1106.16,
       "hunt_score": 50.0
     },
     {
@@ -94093,17 +94126,6 @@
       "country": "China",
       "city": "Yancheng",
       "response_time_ms": 1116.78,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.140.24.37",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bangladesh",
-      "city": "Chittagong",
-      "response_time_ms": 1116.95,
       "hunt_score": 50.0
     },
     {
@@ -95075,6 +95097,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "1.10.248.235",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Thailand",
+      "city": "Bangkok",
+      "response_time_ms": 1130.22,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.160.170",
       "port": 28919,
       "type": "https",
@@ -95845,6 +95878,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "221.153.92.39",
+      "port": 80,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "South Korea",
+      "city": "Anyang-si",
+      "response_time_ms": 1139.07,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "104.129.194.43",
       "port": 11313,
       "type": "https",
@@ -96194,17 +96238,6 @@
       "country": "United States",
       "city": "Wyoming",
       "response_time_ms": 1144.39,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "27.147.177.74",
-      "port": 12051,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Bangladesh",
-      "city": "Dhaka",
-      "response_time_ms": 1144.45,
       "hunt_score": 50.0
     },
     {
@@ -96758,6 +96791,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "165.99.86.236",
+      "port": 8181,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Indonesia",
+      "city": "Jakarta",
+      "response_time_ms": 1152.05,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.164.178",
       "port": 2561,
       "type": "https",
@@ -96964,6 +97008,17 @@
       "country": "Thailand",
       "city": "Bang Lamung",
       "response_time_ms": 1155.15,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "8.134.115.60",
+      "port": 21056,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "China",
+      "city": "Guangzhou",
+      "response_time_ms": 1155.23,
       "hunt_score": 50.0
     },
     {
@@ -97352,17 +97407,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "115.239.234.43",
-      "port": 7302,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "China",
-      "city": "Beijing",
-      "response_time_ms": 1160.34,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "115.76.82.196",
       "port": 10007,
       "type": "https",
@@ -97448,17 +97492,6 @@
       "country": "Vietnam",
       "city": "Hanoi",
       "response_time_ms": 1161.52,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "138.68.235.51",
-      "port": 80,
-      "type": "socks4",
-      "source": "repository:Proxy-List/main",
-      "repository": "Proxy-List/main",
-      "country": "United States",
-      "city": "Santa Clara",
-      "response_time_ms": 1161.59,
       "hunt_score": 50.0
     },
     {
@@ -99409,17 +99442,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "101.132.222.120",
-      "port": 80,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "China",
-      "city": "Shanghai",
-      "response_time_ms": 1191.28,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "115.74.3.211",
       "port": 10008,
       "type": "https",
@@ -100509,6 +100531,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "168.90.13.32",
+      "port": 999,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Colombia",
+      "city": "Chiquinquir\u00e1",
+      "response_time_ms": 1207.48,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "183.80.8.232",
       "port": 16000,
       "type": "https",
@@ -100605,17 +100638,6 @@
       "country": "China",
       "city": "Hangzhou",
       "response_time_ms": 1208.05,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "203.175.103.25",
-      "port": 3125,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Darma",
-      "response_time_ms": 1208.23,
       "hunt_score": 50.0
     },
     {
@@ -100872,17 +100894,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "217.29.208.206",
-      "port": 9999,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "South Africa",
-      "city": "Potchefstroom",
-      "response_time_ms": 1212.53,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "152.53.168.53",
       "port": 22612,
       "type": "https",
@@ -100912,17 +100923,6 @@
       "repository": "heads/main",
       "country": "Canada",
       "city": "Montreal",
-      "response_time_ms": 1213.78,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "121.52.155.39",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Pakistan",
-      "city": "Islamabad",
       "response_time_ms": 1213.78,
       "hunt_score": 50.0
     },
@@ -101587,17 +101587,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "38.226.243.185",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Cikampek",
-      "response_time_ms": 1224.48,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "117.50.217.151",
       "port": 3128,
       "type": "https",
@@ -101639,17 +101628,6 @@
       "country": "Cambodia",
       "city": "Phnom Penh",
       "response_time_ms": 1225.03,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "103.27.177.186",
-      "port": 808,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Hong Kong",
-      "city": "Hong Kong",
-      "response_time_ms": 1225.13,
       "hunt_score": 50.0
     },
     {
@@ -101782,6 +101760,17 @@
       "country": "China",
       "city": "Lishui",
       "response_time_ms": 1227.77,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "157.20.121.131",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Indonesia",
+      "city": "South Jakarta",
+      "response_time_ms": 1228.03,
       "hunt_score": 50.0
     },
     {
@@ -102882,17 +102871,6 @@
       "country": "Germany",
       "city": "Frankfurt am Main",
       "response_time_ms": 1243.94,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "129.153.97.250",
-      "port": 9443,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "Phoenix",
-      "response_time_ms": 1244.03,
       "hunt_score": 50.0
     },
     {
@@ -104018,17 +103996,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "104.168.133.113",
-      "port": 3128,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "United States",
-      "city": "Seattle",
-      "response_time_ms": 1260.28,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "3.235.108.25",
       "port": 80,
       "type": "https",
@@ -104300,17 +104267,6 @@
       "repository": "heads/main",
       "country": "Vietnam",
       "city": "Mai Dich",
-      "response_time_ms": 1264.84,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "125.209.110.83",
-      "port": 39617,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Pakistan",
-      "city": "Karachi",
       "response_time_ms": 1264.84,
       "hunt_score": 50.0
     },
@@ -104631,17 +104587,6 @@
       "country": "Kyrgyzstan",
       "city": "Bishkek",
       "response_time_ms": 1270.54,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "200.10.30.5",
-      "port": 8083,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Colombia",
-      "city": "Pereira",
-      "response_time_ms": 1270.63,
       "hunt_score": 50.0
     },
     {
@@ -105690,6 +105635,17 @@
       "hunt_score": 50.0
     },
     {
+      "ip": "103.153.149.50",
+      "port": 1111,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Indonesia",
+      "city": "Gianyar",
+      "response_time_ms": 1285.9,
+      "hunt_score": 50.0
+    },
+    {
       "ip": "72.10.164.178",
       "port": 20747,
       "type": "https",
@@ -106039,6 +105995,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 1289.95,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "44.246.89.39",
+      "port": 3128,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "United States",
+      "city": "Boardman",
+      "response_time_ms": 1290.05,
       "hunt_score": 50.0
     },
     {
@@ -107406,17 +107373,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "103.124.181.136",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:main/proxies",
-      "repository": "main/proxies",
-      "country": "Bangladesh",
-      "city": "Hossainpur Upazila",
-      "response_time_ms": 1312.73,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "192.210.236.118",
       "port": 3128,
       "type": "https",
@@ -107568,6 +107524,17 @@
       "country": "Singapore",
       "city": "Singapore",
       "response_time_ms": 1315.76,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "45.174.168.5",
+      "port": 999,
+      "type": "https",
+      "source": "repository:main/proxies",
+      "repository": "main/proxies",
+      "country": "Mexico",
+      "city": "Tulancingo",
+      "response_time_ms": 1315.88,
       "hunt_score": 50.0
     },
     {
@@ -108253,14 +108220,14 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "180.104.39.169",
-      "port": 8081,
+      "ip": "47.104.170.144",
+      "port": 21056,
       "type": "https",
       "source": "repository:heads/main",
       "repository": "heads/main",
       "country": "China",
-      "city": "Nanjing",
-      "response_time_ms": 1328.15,
+      "city": "Qingdao",
+      "response_time_ms": 1328.5,
       "hunt_score": 50.0
     },
     {
@@ -108371,17 +108338,6 @@
       "country": null,
       "city": null,
       "response_time_ms": 1331.61,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "195.154.233.154",
-      "port": 8156,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "France",
-      "city": "Paris",
-      "response_time_ms": 1331.67,
       "hunt_score": 50.0
     },
     {
@@ -109078,17 +109034,6 @@
       "hunt_score": 50.0
     },
     {
-      "ip": "109.172.80.158",
-      "port": 443,
-      "type": "https",
-      "source": "repository:PROXY-List/master",
-      "repository": "PROXY-List/master",
-      "country": "The Netherlands",
-      "city": "Rotterdam",
-      "response_time_ms": 1344.23,
-      "hunt_score": 50.0
-    },
-    {
       "ip": "67.43.228.253",
       "port": 12275,
       "type": "https",
@@ -109119,6 +109064,17 @@
       "country": "Canada",
       "city": "Montreal",
       "response_time_ms": 1344.63,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "39.109.113.97",
+      "port": 4090,
+      "type": "socks4",
+      "source": "repository:Proxy-List/main",
+      "repository": "Proxy-List/main",
+      "country": "Hong Kong",
+      "city": "Kwai Chung",
+      "response_time_ms": 1345.01,
       "hunt_score": 50.0
     },
     {
@@ -109196,17 +109152,6 @@
       "country": "Vietnam",
       "city": "Ph\u00fac Lai",
       "response_time_ms": 1346.82,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "167.99.3.26",
-      "port": 7070,
-      "type": "socks4",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "United States",
-      "city": "North Bergen",
-      "response_time_ms": 1346.96,
       "hunt_score": 50.0
     },
     {
@@ -109295,17 +109240,6 @@
       "country": "United States",
       "city": "Ashburn",
       "response_time_ms": 1348.19,
-      "hunt_score": 50.0
-    },
-    {
-      "ip": "160.22.221.29",
-      "port": 8080,
-      "type": "https",
-      "source": "repository:heads/main",
-      "repository": "heads/main",
-      "country": "Indonesia",
-      "city": "Tegal",
-      "response_time_ms": 1348.46,
       "hunt_score": 50.0
     },
     {
@@ -110065,6 +109999,72 @@
       "country": "Hong Kong",
       "city": "Hong Kong",
       "response_time_ms": 1363.12,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "157.180.121.252",
+      "port": 21692,
+      "type": "https",
+      "source": "repository:PROXY-List/master",
+      "repository": "PROXY-List/master",
+      "country": "Finland",
+      "city": "Helsinki",
+      "response_time_ms": 1363.29,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "104.128.138.186",
+      "port": 1080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Germany",
+      "city": "Frankfurt am Main",
+      "response_time_ms": 1363.5,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "203.95.196.74",
+      "port": 8080,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Cambodia",
+      "city": "Phnom Penh",
+      "response_time_ms": 1363.51,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "198.24.188.140",
+      "port": 55697,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": null,
+      "city": null,
+      "response_time_ms": 1363.51,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "14.234.6.143",
+      "port": 5105,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Vietnam",
+      "city": "Ho Chi Minh City",
+      "response_time_ms": 1363.59,
+      "hunt_score": 50.0
+    },
+    {
+      "ip": "93.190.138.100",
+      "port": 11338,
+      "type": "https",
+      "source": "repository:heads/main",
+      "repository": "heads/main",
+      "country": "Netherlands",
+      "city": "Maasdijk",
+      "response_time_ms": 1364.01,
       "hunt_score": 50.0
     }
   ]

@@ -1,31 +1,31 @@
 # 🐕 Proxy Hound Hunt Report
 
-**Generated:** 2026-12-21 05:13:38 UTC
+**Generated:** 2026-12-21 17:57:47 UTC
 
 ## 📊 Hunt Statistics
 
 | Metric | Value |
 |--------|-------|
 | **Territories Hunted** | 4 repositories |
-| **Total Discovered** | 809,956 proxies |
+| **Total Discovered** | 810,327 proxies |
 | **Working Proxies** | 10,000 proxies |
 | **Hunt Success Rate** | 2.17% |
 | **Geographic Coverage** | 10 countries, 10 cities |
-| **Geolocated Proxies** | 16,344 (163.4% coverage) |
+| **Geolocated Proxies** | 16,332 (163.3% coverage) |
 | **Average Hunt Score** | 50.0/100 |
 | **Average Response Time** | 1099ms |
 
 ## 🌍 Geographic Distribution
 
-- **United States**: 2,780 proxies (27.8%)
-- **China**: 2,581 proxies (25.8%)
-- **Canada**: 2,433 proxies (24.3%)
-- **Singapore**: 1,136 proxies (11.4%)
-- **Netherlands**: 1,057 proxies (10.6%)
-- **Vietnam**: 630 proxies (6.3%)
-- **The Netherlands**: 462 proxies (4.6%)
-- **Japan**: 456 proxies (4.6%)
-- **Indonesia**: 397 proxies (4.0%)
+- **United States**: 2,785 proxies (27.9%)
+- **China**: 2,591 proxies (25.9%)
+- **Canada**: 2,435 proxies (24.3%)
+- **Singapore**: 1,132 proxies (11.3%)
+- **Netherlands**: 1,026 proxies (10.3%)
+- **Vietnam**: 629 proxies (6.3%)
+- **The Netherlands**: 493 proxies (4.9%)
+- **Japan**: 454 proxies (4.5%)
+- **Indonesia**: 410 proxies (4.1%)
 - **Germany**: 368 proxies (3.7%)
 
 
@@ -33,24 +33,24 @@
 
 | Repository | Proxies | Hunt Score | Avg Response |
 |------------|---------|------------|---------------|
-| `heads/main` | 14,677 | 50.0/100 | 1409ms |
-| `Proxy-List/main` | 1,631 | 50.0/100 | 1163ms |
-| `PROXY-List/master` | 733 | 50.0/100 | 1006ms |
-| `main/proxies` | 572 | 50.0/100 | 819ms |
+| `heads/main` | 14,675 | 50.0/100 | 1411ms |
+| `Proxy-List/main` | 1,614 | 50.0/100 | 1167ms |
+| `PROXY-List/master` | 736 | 50.0/100 | 1007ms |
+| `main/proxies` | 576 | 50.0/100 | 810ms |
 
 
 ## 🎪 Proxy Types Captured
 
-- **HTTPS**: 15,479 proxies (87.9%)
-- **SOCKS4**: 1,005 proxies (5.7%)
-- **SOCKS5**: 1,129 proxies (6.4%)
+- **HTTPS**: 15,570 proxies (88.5%)
+- **SOCKS4**: 990 proxies (5.6%)
+- **SOCKS5**: 1,041 proxies (5.9%)
 
 
 ## 📈 Performance Metrics
 
 ### Hunt Quality Analysis
-- **Fastest Repository Response**: 819ms
-- **Slowest Repository Response**: 1409ms
+- **Fastest Repository Response**: 810ms
+- **Slowest Repository Response**: 1411ms
 - **Average Hunt Score**: 50.0/100
 - **Pack Success Rate**: 2.17%
 
@@ -172,7 +172,7 @@ The JSON exports can be directly integrated into:
 
 ## 🏆 Hunt Summary
 
-**Proxy Hound v2.1** successfully analyzed **4 repository territories** and discovered **809,956 potential proxies**. Through advanced pack validation and geolocation analysis, **10,000 high-quality proxies** were confirmed working across **10 countries**.
+**Proxy Hound v2.1** successfully analyzed **4 repository territories** and discovered **810,327 potential proxies**. Through advanced pack validation and geolocation analysis, **10,000 high-quality proxies** were confirmed working across **10 countries**.
 
 ### Hunt Success Factors
 - **🎯 Scent Analysis**: 50.0/100 average territory quality
